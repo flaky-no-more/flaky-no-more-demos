@@ -1,0 +1,10 @@
+{
+  "name": "ep02-release-evidence",
+  "private": true,
+  "scripts": {
+    "evidence": "playwright test --repeat-each=25"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ep01-green-but-wrong",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:20": "playwright test --repeat-each=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
