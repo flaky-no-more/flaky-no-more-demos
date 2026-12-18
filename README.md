@@ -40,3 +40,9 @@ How much do two raters agree, with and without anchor examples, and how does an 
 
     python3 agreement.py
     npm install && npm run length-bias
+
+## ep06-clever-hans
+Does the assistant read the request, or just the order of the catalog? Same requests, the right sofa
+listed first or last, and the episode 4 test on the gap. `--mock` runs it without a model.
+
+    python3 clever_hans.py
