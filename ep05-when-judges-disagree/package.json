@@ -1,0 +1,11 @@
+{
+  "name": "ep05-when-judges-disagree",
+  "private": true,
+  "scripts": {
+    "agreement": "python3 agreement.py",
+    "length-bias": "tsx length-bias.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
